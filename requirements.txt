@@ -1,0 +1,4 @@
+numpy
+tensorflow
+# Catatan: tensorflow adalah library besar.
+# Untuk perangkat mobile, Anda mungkin akan menggunakan tensorflow-lite.
